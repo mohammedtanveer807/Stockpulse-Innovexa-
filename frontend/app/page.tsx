@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 import { WarehouseHero3D } from "@/components/landing/WarehouseHero3D";
 import { DemoVideoPlayer } from "@/components/landing/DemoVideoPlayer";
+import { PromoBillboard } from "@/components/landing/PromoBillboard";
 import { TiltCard3D } from "@/components/ui/TiltCard3D";
 import { TeamSection } from "@/components/team/TeamSection";
 
@@ -187,6 +188,9 @@ export default function LandingPage() {
           </div>
         </div>
       </section>
+
+      {/* Luxury Full-Width Promotional Billboard */}
+      <PromoBillboard />
 
       {/* Interactive Demo Video Walkthrough for New Users */}
       <DemoVideoPlayer />
